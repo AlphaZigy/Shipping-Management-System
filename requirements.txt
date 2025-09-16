@@ -1,0 +1,8 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+paynow
+PyJWT
+django-cors-headers
+mysqlclient
+Pillow
